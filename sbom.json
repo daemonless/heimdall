@@ -1,11 +1,11 @@
 {
-  "generated": "2026-10-29T22:00:35Z",
+  "generated": "2026-11-04T16:49:42Z",
   "image": "heimdall",
   "tags": {
     "latest-amd64": {
       "app_version": "v2.8.4",
       "arch": "amd64",
-      "generated": "2026-10-29T21:59:31Z",
+      "generated": "2026-11-04T16:48:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -500,7 +500,7 @@
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.53.4,1"
+            "version": "3.54.1,1"
           },
           {
             "licenses": [
