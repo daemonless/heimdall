@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-25T13:38:26Z",
+  "generated": "2026-12-01T16:01:55Z",
   "image": "heimdall",
   "tags": {
     "latest-amd64": {
       "app_version": "v2.8.4",
       "arch": "amd64",
-      "generated": "2026-11-25T13:27:12Z",
+      "generated": "2026-12-01T16:01:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,7 +259,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -267,6 +267,13 @@
             ],
             "name": "curl",
             "version": "8.23.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -380,106 +387,106 @@
             "licenses": [
               "PHP301"
             ],
-            "name": "php84",
-            "version": "8.4.27_2"
+            "name": "php85",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-ctype",
-            "version": "8.4.27_2"
+            "name": "php85-ctype",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-curl",
-            "version": "8.4.27_2"
+            "name": "php85-curl",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-dom",
-            "version": "8.4.27_2"
+            "name": "php85-dom",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-fileinfo",
-            "version": "8.4.27_2"
+            "name": "php85-fileinfo",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-filter",
-            "version": "8.4.27_2"
+            "name": "php85-filter",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-intl",
-            "version": "8.4.27_2"
+            "name": "php85-intl",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-mbstring",
-            "version": "8.4.27_2"
+            "name": "php85-mbstring",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-opcache",
-            "version": "8.4.27_2"
+            "name": "php85-pdo",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-pdo",
-            "version": "8.4.27_2"
+            "name": "php85-pdo_sqlite",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-pdo_sqlite",
-            "version": "8.4.27_2"
+            "name": "php85-session",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-session",
-            "version": "8.4.27_2"
+            "name": "php85-tokenizer",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-tokenizer",
-            "version": "8.4.27_2"
+            "name": "php85-xml",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-xml",
-            "version": "8.4.27_2"
+            "name": "php85-zip",
+            "version": "8.5.13"
           },
           {
             "licenses": [
               "PHP301"
             ],
-            "name": "php84-zip",
-            "version": "8.4.27_2"
+            "name": "php85-zlib",
+            "version": "8.5.13"
           },
           {
             "licenses": [
@@ -487,6 +494,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -522,7 +536,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 71,
+        "freebsd": 73,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -530,7 +544,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 71
+        "total": 73
       }
     }
   }
