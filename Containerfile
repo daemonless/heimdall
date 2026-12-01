@@ -32,8 +32,8 @@ LABEL org.opencontainers.image.title="Heimdall" \
       io.daemonless.upstream-jq="${UPSTREAM_JQ}" \
       io.daemonless.healthcheck-url="${HEALTHCHECK_ENDPOINT}"
 
-ARG PACKAGES="php84 php84-dom php84-intl php84-opcache php84-pdo_sqlite php84-tokenizer \
-    php84-mbstring php84-xml php84-fileinfo php84-curl php84-ctype php84-zip php84-session php84-filter ca_root_nss"
+ARG PACKAGES="php85 php85-dom php85-intl php85-pdo_sqlite php85-tokenizer \
+    php85-mbstring php85-xml php85-fileinfo php85-curl php85-ctype php85-zip php85-zlib php85-session php85-filter ca_root_nss"
 
 # Install PHP runtime packages
 RUN pkg update && \
