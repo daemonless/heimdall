@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21T18:38:39Z",
+  "generated": "2026-12-21T19:32:22Z",
   "image": "heimdall",
   "tags": {
     "latest-aarch64": {
       "app_version": "v2.8.7",
       "arch": "aarch64",
-      "generated": "2026-12-21T18:37:41Z",
+      "generated": "2026-12-21T19:31:22Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
