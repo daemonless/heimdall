@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 ARG APP_VERSION=""
 
 FROM ghcr.io/daemonless/nginx-base:${BASE_VERSION}
