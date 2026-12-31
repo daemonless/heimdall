@@ -3,7 +3,7 @@ name: heimdall
 x-daemonless:
   title: "Heimdall"
   icon: ":material-view-dashboard:"
-  category: "Utilities"
+  category: "Productivity & Docs"
   description: "An Application dashboard and launcher — organize all your web apps and services in one place."
   upstream_url: "https://github.com/linuxserver/Heimdall"
   web_url: "https://heimdall.site/"
