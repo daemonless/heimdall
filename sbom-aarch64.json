@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-28T00:33:32Z",
+  "generated": "2026-12-31T11:06:52Z",
   "image": "heimdall",
   "tags": {
     "latest-aarch64": {
-      "app_version": "v2.8.9",
+      "app_version": "v2.8.10",
       "arch": "aarch64",
-      "generated": "2026-12-28T00:32:29Z",
+      "generated": "2026-12-31T11:06:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -260,6 +260,13 @@
             ],
             "name": "curl",
             "version": "8.24.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
           },
           {
             "licenses": [
@@ -529,7 +536,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 72,
+        "freebsd": 73,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -537,7 +544,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 72
+        "total": 73
       }
     }
   }
